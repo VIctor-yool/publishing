@@ -1,0 +1,174 @@
+header {
+  background-color: #ca1727;
+}
+
+.header__upper {
+  width: 100%;
+  max-width: 1592px;
+  margin: 0 auto;
+
+  background-color: #ca1727;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 0px;
+}
+
+.header__upper > .left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__upper > .left i {
+  font-size: 23px;
+  color: white;
+  padding-left: 10px;
+}
+
+.header__upper > .left > .left__letter {
+  padding: 4px;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.header__upper > .left > button {
+  color: white;
+  font-weight: 750;
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 3px;
+  padding: 6px 12px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.header__upper > .right {
+  color: white;
+}
+
+.header__upper > .right i {
+  font-size: 30px;
+  color: white;
+}
+
+.header__upper > .right > .right__letter {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.header__upper > .right button {
+  padding: 1px 5px 8px 0px;
+  color: white;
+  font-weight: bold;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.header__lower {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid rgb(209, 201, 201);
+}
+
+.header__lower > .lower__banner {
+  width: 100%;
+  max-width: 1592px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__lower > .lower__banner > .logo {
+  width: 219px;
+  height: 45px;
+  padding: 45px 0px;
+  background-image: url(../image/nw-logo.svg);
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.header__lower > .lower__banner > .lower__searchbox {
+  color: #ccc;
+  width: 484px;
+  height: 48px;
+  padding: 10px 10px 10px 16px;
+  background-color: #f6f6f6;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.lower__searchbox > .searchbox__letter {
+  color: #8f8f8f;
+  display: flex;
+  align-items: center;
+}
+.lower__searchbox > i {
+  color: black;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.header__lower > .lower__banner > .lower__price {
+  font-weight: bold;
+  margin-left: 200px;
+  position: relative;
+  padding: 10px 10px 20px 0px;
+}
+
+.header__lower > .lower__banner > .lower__price i {
+  font-size: 27px;
+}
+
+.header__lower > .lower__banner > .lower__price > .quantity {
+  width: 20px;
+  height: 20px;
+  color: white;
+  background-color: #e23443;
+  border-radius: 50%;
+  font-size: 14px;
+
+  position: absolute;
+  top: 0px;
+  right: 0px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header__menu {
+  width: 100%;
+  background-color: white;
+}
+
+.header__menu > ul {
+  width: 100%;
+  max-width: 1592px;
+  margin: 0 auto;
+
+  background-color: white;
+  display: flex;
+}
+
+.header__menu > ul > li {
+  padding: 22px 16px;
+  background-color: transparent;
+
+  font-weight: 400;
+  line-height: 22px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.header__menu > ul > li:hover {
+  background-color: #f6f6f6;
+}

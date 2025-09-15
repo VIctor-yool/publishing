@@ -1,0 +1,72 @@
+.header__lower {
+  width: 100%;
+  background-color: white;
+  border: 1px solid #f3eef5;
+}
+
+.header__lowerbox {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+
+  padding: 20px 0px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__lowerbox > .lower__search {
+  width: 500px;
+  height: 50px;
+  background-color: #f6f6f6;
+
+  position: relative;
+}
+
+.header__lowerbox > .lower__search input {
+  width: 100%;
+  max-width: 500px;
+  height: 50px;
+  font-size: 16px;
+}
+
+.header__lowerbox > .lower__search i {
+  font-size: 35px;
+  position: absolute;
+  top: 7px;
+  right: 5px;
+  cursor: pointer;
+}
+
+.header__lowerbox > .price {
+  margin-left: 250px;
+
+  font-weight: bold;
+
+  position: relative;
+  padding: 10px 10px 20px 0px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.header__lowerbox > .price i {
+  font-size: 27px;
+}
+.header__lowerbox > .price > .quantity {
+  width: 20px;
+  height: 20px;
+  color: white;
+  background-color: #e23443;
+  border-radius: 50%;
+  font-size: 14px;
+
+  position: absolute;
+  top: 0px;
+  right: 0px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

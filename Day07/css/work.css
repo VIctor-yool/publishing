@@ -1,0 +1,77 @@
+.work {
+  margin-top: 100px;
+}
+
+.work__head {
+  width: 100%;
+  max-width: 1024px;
+  margin: 100px auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.work__head h1 {
+  font-size: 42px;
+  color: #3f51b5;
+}
+
+.work__container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.work__photo {
+  width: 300px;
+  height: 300px;
+
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+.work__photo1 {
+  background-image: url(../image/New\ World\ Taumarunui\ Logo\ -\ Visit\ Ruapehu.jpg);
+}
+.work__photo2 {
+  background-image: url(../image/trade\ me.png);
+}
+
+.work__photo3 {
+  background-image: url(../image/ANZ-Emblem.png);
+}
+
+.photoyet {
+  background-image: url(../image/hourglass.webp);
+}
+
+.work__container-screenbox {
+  width: 100%;
+  height: 100%;
+  background-color: #3f51b5;
+  opacity: 0.8;
+
+  color: white;
+  font-size: 27px;
+  padding: 35px 0px 0px 25px;
+
+  position: absolute;
+  top: 0px;
+  left: 0px;
+
+  transform: translateY(-100%);
+  transition: all 0.3s;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.work__photo:hover > .work__container-screenbox {
+  transform: translateY(0);
+}

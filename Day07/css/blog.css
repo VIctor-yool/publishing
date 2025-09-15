@@ -1,0 +1,68 @@
+.blog__head {
+  width: 100%;
+  max-width: 1024px;
+  margin: 100px auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.blog__head h1 {
+  font-size: 42px;
+  color: #3f51b5;
+}
+
+.blog__container {
+  width: 100%;
+
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.blog__display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.blog__display-photo {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+
+  background-position: 50% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  cursor: pointer;
+}
+
+.blog__photo1 {
+  background-image: url(../image/insta1.jpg);
+}
+
+.blog__photo2 {
+  background-image: url(../image/insta2.JPEG);
+}
+
+.blog__photo3 {
+  background-image: url(../image/insta3.JPEG);
+}
+
+.blog__photo4 {
+  background-image: url(../image/insta4.JPEG);
+}
+
+.blog__display-date {
+  text-align: center;
+  color: #9e9e9e;
+}

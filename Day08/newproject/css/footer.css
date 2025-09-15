@@ -1,0 +1,93 @@
+.footer {
+  background-color: black;
+  padding: 36px 0px;
+  border-bottom: 1px solid rgb(209, 201, 201, 0.3);
+}
+
+.footer__container > .category {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+}
+
+.footer__container > .category > .columnbox {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.footer__container > .category > .columnbox h5 {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding-bottom: 16px;
+  cursor: pointer;
+}
+
+.footer__container > .category > .columnbox p {
+  color: white;
+  font-size: 14px;
+  padding: 8px 0px;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.followbox i {
+  width: 30px;
+  height: 30px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.followbox .nz {
+  width: 115px;
+  height: 45px;
+  cursor: pointer;
+}
+
+.followbox .frolley {
+  width: 65px;
+  height: 61px;
+  cursor: pointer;
+}
+
+.footer__container
+  > .category
+  > .columnbox
+  > .explorebox
+  .legalbox
+  .servicebox
+  .more
+  .follow {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__container > .category > .app {
+  width: 230px;
+  height: 350px;
+  border: 1px solid #333;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  align-items: center;
+}
+
+.footer__container > .category > .app p {
+  font-size: 14px;
+  color: white;
+}
+
+.footer__container > .category > .app img {
+  cursor: pointer;
+}

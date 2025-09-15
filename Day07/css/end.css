@@ -1,0 +1,16 @@
+.end {
+  width: 100%;
+  max-width: 1024px;
+  margin: 100px auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.end > p {
+  font-size: 45px;
+  font-weight: bold;
+  padding: 20px 0px;
+}

@@ -1,0 +1,36 @@
+nav {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav > h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #444444;
+}
+
+nav > h1:hover {
+  cursor: pointer;
+}
+
+nav > .menu > button {
+  font-size: 15px;
+  font-weight: bold;
+  color: #555555;
+  padding: 20px 40px;
+  border: none;
+  background-color: transparent;
+  transition: all 0.3s;
+}
+
+nav > .menu > button:hover {
+  color: white;
+  background-color: #555555;
+  cursor: pointer;
+}

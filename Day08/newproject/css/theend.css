@@ -1,0 +1,26 @@
+.theend {
+  background-color: black;
+  padding: 30px;
+}
+
+.theend > .contents {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+.theend > .contents img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.theend > .contents p {
+  color: white;
+  font-size: 14px;
+}

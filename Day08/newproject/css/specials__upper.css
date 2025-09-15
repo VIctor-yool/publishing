@@ -1,0 +1,48 @@
+.specials__upper {
+  width: 100%;
+  background-color: #f6f6f6;
+}
+
+.specials__upper > .specials__upper-box {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.specials__upper-box > .title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.specials__upper-box > .title span {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.specials__upper-box > .title button {
+  background-color: transparent;
+  color: #571060;
+  font-weight: 800;
+  border: 2px solid #571060;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.specials__upper-box > .title button:hover {
+  background-color: #571060;
+  color: white;
+}
+
+.specials__upper-box > .sub span {
+  color: #231f20;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+}

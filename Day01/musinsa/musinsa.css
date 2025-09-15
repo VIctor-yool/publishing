@@ -1,0 +1,61 @@
+.container {
+  width: 2000px;
+  display: flex;
+}
+.adidas {
+  width: 400px;
+}
+.name {
+  font-weight: 1000;
+}
+.cpgn {
+  width: 400px;
+}
+.crocs {
+  width: 400px;
+}
+.newera {
+  width: 400px;
+}
+.nike {
+  width: 400px;
+}
+.this {
+  width: 400px;
+}
+.adidasp {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}
+.cpgnp {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}
+.crocsp {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}
+.newerap {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}
+.nikep {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}
+.thisp {
+  width: 400px;
+  height: 500px;
+  border: none;
+  object-fit: cover;
+}

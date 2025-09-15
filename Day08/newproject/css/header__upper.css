@@ -1,0 +1,74 @@
+.totalheader {
+  width: 100%;
+  position: fixed;
+  top: 0px;
+  z-index: 1000;
+}
+
+.header__upper {
+  background-color: #ca1727;
+}
+
+.header__upperbox {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__upper-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__upper-left i {
+  color: white;
+  font-size: 30px;
+}
+
+.header__upper-left span {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 15px 0px;
+  margin-right: 10px;
+}
+
+.header__upper-left button {
+  color: white;
+  background-color: transparent;
+  padding: 8px 13px;
+  border: 2px solid white;
+  border-radius: 3px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.header__upper-right {
+  display: flex;
+  align-items: center;
+}
+.header__upper-right i {
+  color: white;
+  font-size: 30px;
+}
+
+.header__upper-right span {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.header__upper-right button {
+  color: white;
+  background-color: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}

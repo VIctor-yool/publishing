@@ -1,0 +1,71 @@
+.banner__upper {
+  background-color: #e11a2c;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2) inset;
+  margin-top: 90px;
+}
+
+.banner__upper > .upper__promotion {
+  width: 100%;
+  height: 348px;
+  max-width: 1530px;
+  margin: 0 auto;
+  padding: 50px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.banner__upper > .upper__promotion > .promotion__letter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner__upper
+  > .upper__promotion
+  > .promotion__letter
+  > .promotion__letter-head {
+  color: white;
+  font-size: 50px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.banner__upper
+  > .upper__promotion
+  > .promotion__letter
+  > .promotion__letter-sub {
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  margin-bottom: 16px;
+}
+
+.banner__upper > .upper__promotion > .promotion__letter button {
+  color: #571060;
+  border: 2px solid white;
+  padding: 10px 16px;
+  border-radius: 3px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 17px;
+  cursor: pointer;
+}
+
+.banner__upper > .upper__promotion > .promotion__letter button:hover {
+  opacity: 0.8;
+}
+
+.banner__upper > .upper__promotion > .promotion__photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner__upper > .upper__promotion > .promotion__photo img {
+  width: 500px;
+  height: 300px;
+}

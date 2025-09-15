@@ -1,0 +1,325 @@
+.specials__lower {
+  width: 100%;
+  background-color: #f6f6f6;
+  position: relative;
+
+  padding-bottom: 50px;
+}
+
+.specials__lower-box {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 50px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.specials__lower-box h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #231f20;
+}
+
+.specials__lower-box i {
+  font-size: 25px;
+  font-weight: 400;
+  margin-left: 5px;
+}
+
+.specials__lower-box button {
+  color: #571060;
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  position: absolute;
+  top: 60px;
+  right: 150px;
+
+  display: flex;
+  align-items: center;
+}
+
+.specials__deck {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.specials__deck > .maincard {
+  width: 280px;
+  height: 485px;
+  background-color: #e11b2c;
+  border: none;
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  box-shadow: 0px 0px 3px black;
+}
+
+.specials__deck > .maincard span {
+  font-size: 55px;
+  color: rgb(226, 226, 99);
+  font-weight: 1000;
+  text-shadow: 2px 2px 5px black;
+}
+
+.specials__deck > .maincard i {
+  font-size: 50px;
+  font-weight: 300;
+  position: absolute;
+  right: 25px;
+  bottom: 28%;
+}
+
+.specials__deck > .maincard button {
+  padding: 8px 24px;
+  color: #571060;
+  background-color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+
+  position: absolute;
+  bottom: 15%;
+  cursor: pointer;
+  box-shadow: 0px 0px 5px black;
+}
+
+.specials__deck > .maincard button:hover {
+  opacity: 0.8;
+}
+
+.specials__deck .card {
+  width: 280px;
+  height: 485px;
+
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0px 0px 5px black;
+}
+
+.specials__deck .card__head {
+  width: 100%;
+  padding: 0px 10px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.specials__deck > .card .nametag {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.specials__deck > .card .name {
+  font-size: 15px;
+  color: #231f20;
+  padding: 20px 0px 0px 10px;
+  cursor: pointer;
+}
+
+.specials__deck > .card .package {
+  font-size: 13px;
+  color: #666666;
+  padding-left: 10px;
+  cursor: pointer;
+}
+
+.specials__deck > .card img {
+  width: 140px;
+  height: 140px;
+  margin-top: 100px;
+  margin-left: 70px;
+  cursor: pointer;
+}
+
+.specials__deck > .card .pricebox {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+  padding: 15px;
+}
+
+.specials__deck > .card .pricezone {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  margin-top: 40px;
+}
+
+.specials__deck > .card .mainprice {
+  font-size: 37px;
+  font-weight: bold;
+  color: #231f20;
+}
+
+.specials__deck > .card .subtag {
+  display: flex;
+  flex-direction: column;
+}
+
+.specials__deck > .card .subprice {
+  font-size: 23px;
+  font-weight: bold;
+  color: #231f20;
+}
+
+.specials__deck > .card .subquantity {
+  font-size: 11px;
+  font-weight: 600;
+  color: #231f20;
+}
+
+.specials__deck > .card .unitprice {
+  font-size: 11px;
+  color: #666666;
+  margin-left: 10px;
+}
+
+.specials__deck > .card i {
+  color: #571060;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.specials__deck .quantitybox {
+  width: 100%;
+  padding: 0px 15px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.specials__deck input {
+  width: 120px;
+  height: 40px;
+  padding-left: 15px;
+  text-align: center;
+  border: 1px solid #999;
+  border-radius: 5px;
+}
+
+.specials__deck .unit {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  color: #666;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.specials__deck .addbutton {
+  width: 80px;
+  height: 40px;
+  color: white;
+  background-color: #571060;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+.specials__deck .addbutton:hover {
+  opacity: 0.8;
+}
+
+.specials__lower > .dots {
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+
+.specials__lower > .dots .purpledot {
+  width: 8px;
+  height: 8px;
+  border: none;
+  border-radius: 50%;
+  background-color: #571060;
+  margin-top: 30px;
+}
+
+.specials__lower > .dots .dot {
+  width: 8px;
+  height: 8px;
+  border: none;
+  border-radius: 50%;
+  background-color: #a09c9c;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.specials__lower > .dots > .turnover {
+  display: flex;
+  flex-direction: row;
+
+  position: absolute;
+  top: 15px;
+  right: 0px;
+  gap: 10px;
+}
+
+.specials__lower > .dots > .turnover > .previouspage {
+  width: 30px;
+  height: 30px;
+  color: #a09c9c;
+  border: 2px solid #a09c9c;
+  font-size: 30px;
+  border-radius: 50%;
+  background-color: transparent;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.specials__lower > .dots > .turnover > .nextpage {
+  width: 30px;
+  height: 30px;
+  color: #571060;
+  border: 2px solid #571060;
+  font-size: 30px;
+  border-radius: 50%;
+  background-color: transparent;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.specials__lower > .dots > .turnover > .nextpage:hover {
+  color: white;
+  background-color: #571060;
+}

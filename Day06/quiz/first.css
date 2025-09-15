@@ -1,0 +1,49 @@
+.first {
+  width: 100vw;
+  height: 842px;
+  background-color: black;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.first > .letter {
+  width: 1180px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.first > .letter > h1 {
+  color: white;
+  font-size: 120px;
+  margin-bottom: 20px;
+}
+
+.first > .letter span {
+  color: #888888;
+  line-height: 1.3;
+}
+
+.first > .letter > .message {
+  margin-bottom: 60px;
+}
+
+.first > .letter > button {
+  width: 400px;
+  height: 30px;
+  font-weight: bold;
+  background-color: transparent;
+  border: 1px solid #bbb;
+  color: white;
+  transition: all 0.3s;
+}
+
+.first > .letter > button:hover {
+  color: #555555;
+  background-color: white;
+  cursor: pointer;
+}
